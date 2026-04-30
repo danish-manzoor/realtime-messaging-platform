@@ -71,10 +71,6 @@ php artisan reverb:start
 ```bash
 php artisan schedule:work
 ```
-## Default Credentials
-
-Email: admin@example.com
-Password: password
 
 ## Requirements
 
